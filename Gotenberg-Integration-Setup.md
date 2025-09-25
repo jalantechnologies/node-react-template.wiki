@@ -77,6 +77,10 @@ Preview deployments are created automatically via GitHub Actions when a Pull Req
 - Each preview environment is accessible via a unique URL (generated per PR).
 - The app connects to the shared Gotenberg Preview service over HTTPS.
 
+Example:
+- App Preview → `https://<github_sha>.preview.domain.com`
+- Gotenberg Preview → `https://gotenberg-preview.domain.com`
+
 You don’t need to start anything manually — simply push a PR and the workflow will:
 
 - Build the app.
@@ -89,6 +93,9 @@ Production deployments are also handled by GitHub Actions workflows, triggered w
 - A dedicated Gotenberg instance is provisioned for production workloads.
 - The production app communicates only with this dedicated instance.
 - Both app and Gotenberg are hosted on DigitalOcean.
+Example:
+- App url → `https://domain.com`
+- Gotenberg URL - `https://gotenberg.domain.com`
 
 **Deployment steps:**
 
